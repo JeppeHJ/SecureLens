@@ -68,7 +68,7 @@
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/YourOrg/SecureLens.git
+   git clone https://github.com/JeppeHJ/SecureLens.git
    cd SecureLens
 
 2. **Open the solution (SecureLens.sln) in Visual Studio, VS Code, or any preferred .NET IDE.**
